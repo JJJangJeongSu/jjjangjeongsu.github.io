@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko" id="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="같은 장소에 있는 사람들과 익명으로 대화하는 위치 기반 채팅 앱">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffffff">
+<title>SpotChat — 박정수</title>
+<link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
+<link rel="preload" href="assets/type/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="viewer.js"></script>
+</head>
+<body class="spotchat"><a href="#content" class="skip">본문으로 건너뛰기</a>
+<header class="top wrap">
+  <a class="brand" href="index.html" aria-label="박정수 홈"><img src="assets/monogram.svg" alt="" width="28" height="28"><span>Jeongsu Park</span></a>
+  <nav aria-label="주요 메뉴">
+    <a href="index.html#projects">Projects</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+<main class="wrap" id="content">
+<article class="detail">
+    <div class="case-intro">
+      <div><h1>SpotChat</h1><p class="date">2024.09 ~ 2024.12</p><p class="line">같은 장소에 있는 사람들과 익명으로 대화하는 위치 기반 채팅 앱</p></div>
+      <a class="art art-spotchat" href="assets/spot/4.png" data-zoom="SpotChat 홈" data-group="covers" aria-label="SpotChat 홈 확대 보기"><svg class="city" aria-hidden="true" viewBox="0 0 600 400" fill="none"><path d="M-10 21L635 344M460-8L204 420M559-5L321 440M114-22L-4 187M286-20L67 404M-29 159L503 438M-6 285L222 418M294-44L675 147M197-32L626 209M624 50L381 462M478-32L361 188" stroke="#fff" stroke-width="8"/><path d="M-38 185Q100 256 145 265T286 284Q377 282 414 214L470 103Q490 67 539 83L646 131" stroke="#22906b" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 12"/><circle cx="82" cy="243" r="14" stroke="#fff" stroke-width="6" fill="#24ae82"/><path d="M502 86c-6-10-23-27-23-43a23 23 0 0 1 46 0c0 15-17 34-23 43" fill="#139366"/><circle cx="502" cy="43" r="8" fill="#fff"/></svg><img class="mobile first" fetchpriority="high" decoding="async" width="720" height="1511" srcset="assets/previews/spot/4-112.webp 112w, assets/previews/spot/4-160.webp 160w, assets/previews/spot/4-240.webp 240w, assets/previews/spot/4-352.webp 352w, assets/previews/spot/4-512.webp 512w, assets/spot/4.png 720w" sizes="(max-width: 700px) 25vw, min(16vw, 190px)" src="assets/spot/4.png" alt=""><img class="mobile second" fetchpriority="high" decoding="async" width="720" height="1455" srcset="assets/previews/spot/5-112.webp 112w, assets/previews/spot/5-160.webp 160w, assets/previews/spot/5-240.webp 240w, assets/previews/spot/5-352.webp 352w, assets/previews/spot/5-512.webp 512w, assets/spot/5.png 720w" sizes="(max-width: 700px) 25vw, min(16vw, 190px)" src="assets/spot/5.png" alt=""></a>
+    </div>
+    <section id="overview" class="section split"><h2>Overview</h2><div><p class="summary">혼자 듣는 수업에서 과제가 쏟아진 날, 같은 강의실에 있는 사람들과 푸념 한마디 나누고 싶었습니다.</p><dl class="profile"><div><dt>Role</dt><dd>3인 · 아이디어 제안, 서비스 기획 및 Flutter 앱 개발</dd></div><div><dt>Tech Stack</dt><dd>Dart · Flutter · Firebase</dd></div><div><dt>Outcome</dt><dd>광운대학교 참빛설계학기 장려상</dd></div></dl></div></section>
+    <section  class="section split"><h2>Problems</h2><div><div class="issues"><div><h3>반응을 나눌 공간의 부족</h3><p>영상에는 댓글을 달 수 있지만, 강의실이나 공연장에서는 같은 장면을 본 사람들과 바로 감상을 나누기 어려웠습니다.</p></div><div><h3>낯선 사람에게 말을 거는 부담</h3><p>혼자 축제에 갔을 때 궁금한 게 있어도 옆 사람에게 선뜻 묻기 어려웠습니다.</p></div></div></div></section><section class="section split opportunity"><h2>Opportunity</h2><p>현장에서는 반응을 나누고, 멀리서는 대화를 읽으며 분위기를 느끼는 경험</p></section><section  class="section split"><h2>Goals</h2><div><div class="goals"><div class="goal"><div>대화 공간 부족</div><span aria-hidden="true">→</span><div><h3>장소별 익명 채팅방</h3><p>같은 강의를 듣거나 공연을 보는 사람들이 익명으로 이야기를 나눕니다.</p></div></div><div class="goal"><div>직접 묻는 부담</div><span aria-hidden="true">→</span><div><h3>단체 대화방 및 쪽지</h3><p>채팅방에 질문을 남기고 답을 준 사람과 쪽지로 대화를 이어갑니다.</p></div></div></div></div></section><section id="process" class="section process"><h2>Process</h2><div class="step-pair"><div class="step"><div class="step-content"><h3>채팅방 참여 방식</h3><p>대화는 어디서든 읽을 수 있고, 메시지는 해당 구역 안에서만 보낼 수 있도록 설계했습니다.</p></div></div><div class="step"><div class="step-content"><h3>교내 베타 테스트 준비</h3><p>참가자들이 여러 방에 흩어지지 않도록 도서관, 새빛관, 비마관 세 곳의 채팅방을 추천했습니다.</p></div><figure class="process-visual" aria-label="시각자료"><a class="shot" href="assets/process/spot-guide.png" data-zoom="교내 베타 테스트 안내문" data-group="process" aria-label="교내 베타 테스트 안내문 확대 보기"><span class="focus-frame" style="--ratio:598/356;--size:106.0200668896321%;--x:-3.511705685618729%;--y:-87.07865168539325%"><img loading="lazy" decoding="async" width="634" height="675" srcset="assets/previews/process/spot-guide-352.webp 352w, assets/previews/process/spot-guide-512.webp 512w, assets/process/spot-guide.png 634w" sizes="auto, 100vw" src="assets/process/spot-guide.png" alt="교내 베타 테스트 안내문"></span></a><figcaption>교내 베타 테스트 안내문</figcaption></figure></div></div></section><section class="final section" id="final-product">
+  <div class="gallery phone">
+   <h2>Final Product</h2>
+   <div class="result-pairs"><section class="result">
+    <div class="result-copy"><h3>주변 채팅방 찾기</h3><p>지도와 목록에서 지금 메시지를 보낼 수 있는 방을 찾습니다.</p></div>
+    <div class="result-views"><a class="shot" href="assets/spot/4.png" data-zoom="SpotChat · 홈의 지도와 구역별 입장 가능 여부" data-group="final" aria-label="SpotChat · 홈의 지도와 구역별 입장 가능 여부 확대 보기"><span class="focus-frame" style="--ratio:720/1511;--size:100%;--x:0%;--y:0%"><img loading="lazy" decoding="async" width="720" height="1511" srcset="assets/previews/spot/4-352.webp 352w, assets/previews/spot/4-512.webp 512w, assets/spot/4.png 720w" sizes="auto, 100vw" src="assets/spot/4.png" alt="SpotChat · 홈의 지도와 구역별 입장 가능 여부"></span></a><a class="shot" href="assets/spot/5.png" data-zoom="SpotChat · 거리와 채팅 가능 여부로 찾는 채팅방 목록" data-group="final" aria-label="SpotChat · 거리와 채팅 가능 여부로 찾는 채팅방 목록 확대 보기"><span class="focus-frame" style="--ratio:720/1455;--size:100%;--x:0%;--y:0%"><img loading="lazy" decoding="async" width="720" height="1455" srcset="assets/previews/spot/5-352.webp 352w, assets/previews/spot/5-512.webp 512w, assets/spot/5.png 720w" sizes="auto, 100vw" src="assets/spot/5.png" alt="SpotChat · 거리와 채팅 가능 여부로 찾는 채팅방 목록"></span></a></div>
+   </section><section class="result">
+    <div class="result-copy"><h3>쪽지 보내기</h3><p>단체 대화방에서 상대방의 프로필을 눌러 쪽지를 보냅니다.</p></div>
+    <div class="result-views sequence"><div class="marked-screen"><a class="shot" href="assets/spot/9.png" data-zoom="SpotChat · 비마관 단체 대화방의 상대방 프로필" data-group="final" aria-label="SpotChat · 비마관 단체 대화방의 상대방 프로필 확대 보기"><span class="focus-frame" style="--ratio:1080/2220;--size:100%;--x:0%;--y:0%"><img loading="lazy" decoding="async" width="1080" height="2220" srcset="assets/previews/spot/9-352.webp 352w, assets/previews/spot/9-512.webp 512w, assets/previews/spot/9-736.webp 736w, assets/spot/9.png 1080w" sizes="auto, 100vw" src="assets/spot/9.png" alt="SpotChat · 비마관 단체 대화방의 상대방 프로필"></span></a><span aria-hidden="true" class="screen-mark" style="left:3.425925925925926%;top:60.31531531531531%;width:11.481481481481481%;height:5.585585585585585%"></span></div><div class="marked-screen"><a class="shot" href="assets/spot/profile.png" data-zoom="SpotChat · 상대 프로필의 쪽지 버튼" data-group="final" aria-label="SpotChat · 상대 프로필의 쪽지 버튼 확대 보기"><span class="focus-frame" style="--ratio:1080/2220;--size:100%;--x:0%;--y:0%"><img loading="lazy" decoding="async" width="1080" height="2220" srcset="assets/previews/spot/profile-352.webp 352w, assets/previews/spot/profile-512.webp 512w, assets/previews/spot/profile-736.webp 736w, assets/spot/profile.png 1080w" sizes="auto, 100vw" src="assets/spot/profile.png" alt="SpotChat · 상대 프로필의 쪽지 버튼"></span></a><span aria-hidden="true" class="screen-mark" style="left:21.48148148148148%;top:54.27927927927928%;width:16.296296296296298%;height:10.18018018018018%"></span></div></div>
+   </section></div>
+  </div>
+ </section>
+  </article>
+</main>
+<a class="to-top" href="#top" aria-label="맨 위로" title="맨 위로"><svg class="arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7" /></svg></a>
+</body></html>
